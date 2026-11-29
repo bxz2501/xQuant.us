@@ -46,10 +46,6 @@ const FAQ_EN: Entry[] = [
     a: "Backtesting has been successful. I'm currently building the program for automated trading.",
   },
   {
-    q: "I graduated from a top university — if I wanted to study stock trading, I should do better than you.",
-    a: "Completely agree. The trading API has a free-text field on each order — you can put your university's name there.",
-  },
-  {
   q: "I am not greedy. With more than 100 billion dollars traded in the stock market every day, I don't believe I can't find a way to make 1,000 dollars a day.",
   a: "It is possible, but incredibly difficult. The reason is that other market participants are not grass eaters. Firms like Akuna Capital, Citadel Securities, Jane Street, Renaissance Technologies, and Two Sigma would erase an opportunity even if it were worth less than a penny. Competing against them is like bringing a knife to a nuclear war.",
 },
@@ -72,6 +68,14 @@ const FAQ_EN: Entry[] = [
   {
     q: "Whose account trades first?",
     a: "There's no advantage to trading first, and which account goes first is random.",
+  },
+  {
+    q: "Why is my account's return different from what your website shows?",
+    a: "Most likely you moved money in or out, which left more idle cash, or made one stock's weight larger. If yours is a margin account, you may hold more stock than the account on the website, which is a cash retirement account.",
+  },
+  {
+    q: "Why doesn't the change in excess return on your website match what I see each day?",
+    a: "Today's account return minus today's S&P return is not the same as today's excess return minus yesterday's excess return. The excess return on the website, today's and yesterday's alike, is measured against the start of the year, while the daily account return and daily S&P return you watch are each measured against yesterday.",
   },
 ];
 
@@ -117,10 +121,6 @@ const FAQ_ZH: Entry[] = [
     a: "测试已经成功，正在写程序进行自动交易。敬请期待",
   },
   {
-    q: "我是名牌大学毕业，应该可以比你做得更好，如果我想研究股票的话。",
-    a: "完全同意。API 在下单时有一个自由字节的 field，你可以把你大学名字写在上面。",
-  },
-  {
   q: "我不贪心。股市每天交易额超过上千亿美元，我不相信连一天赚1000美元的机会都找不到。",
   a: "理论上是有可能的，但实际上极其困难。原因在于，市场里的其他参与者都不是吃素的。像 Akuna Capital、Citadel Securities、Jane Street、Renaissance Technologies、Two Sigma 这样的公司，哪怕只有不到一分钱的机会，也会被它们迅速消灭掉。和它们竞争，就像拿着小刀参加核战争。",
 },
@@ -143,6 +143,14 @@ const FAQ_ZH: Entry[] = [
   {
     q: "谁的账户先交易？",
     a: "先交易没有任何好处，而谁先交易是随机的。",
+  },
+  {
+    q: "为什么我账户的回报和你网站显示的不一样？",
+    a: "很可能是你有资金进出，造成空置现金多了，或者某个股票权重比例高了。如果你的账户是融资账户，你买的股票可能会多于网站上的账户。网站上的账户是一个退休金的现金账户。",
+  },
+  {
+    q: "你网站显示的超额收益的增加和我每天观察的不一样？",
+    a: "你每天观察到的今天账户收益减去S&P今天收益，并不等于今天超额收益减去昨天超额收益，因为今天超额收益是和今年开始日前对比，昨天超额收益也是如此，而你观察的今天账户收益和S&P今天收益都是和昨天数据对比。",
   },
 ];
 
